@@ -1,1 +1,124 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kore Official - Inscription</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  body{background:#0f0f0f;color:#fff;display:flex;justify-content:center;padding:20px}
+  .box{background:#1a1a1a;width:100%;max-width:420px;padding:25px;border-radius:20px;border:1px solid #333}
+  h1{text-align:center;color:#25D366;font-size:24px}
+  p{text-align:center;color:#aaa;font-size:14px;margin:8px 0 20px}
+  label{display:block;margin-top:15px;margin-bottom:5px;font-size:14px}
+  input,select{width:100%;padding:13px;border-radius:10px;border:1px solid #333;background:#222;color:#fff;font-size:15px;outline:none}
+  input:focus,select:focus{border-color:#25D366}
+  button{width:100%;margin-top:22px;padding:14px;background:#25D366;color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer}
+  button:hover{background:#1eb856}
+  .footer{text-align:center;font-size:12px;color:#666;margin-top:15px}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>KORE OFFICIAL</h1>
+  <p>Inscription pour tous les pays africains<br>Inscris-toi et rejoins-nous sur WhatsApp</p>
+  <form id="formInscription">
+    <label>Nom complet *</label>
+    <input type="text" id="nom" placeholder="Ex: Jean Koffi" required>
 
+    <label>Adresse Gmail *</label>
+    <input type="email" id="gmail" placeholder="Ex: jeankoffi@gmail.com" required>
+
+    <label>Pays *</label>
+    <select id="pays" required>
+      <option value="">-- Choisis ton pays --</option>
+      <option value="Algérie|+213">Algérie (+213)</option>
+      <option value="Angola|+244">Angola (+244)</option>
+      <option value="Bénin|+229">Bénin (+229)</option>
+      <option value="Botswana|+267">Botswana (+267)</option>
+      <option value="Burkina Faso|+226">Burkina Faso (+226)</option>
+      <option value="Burundi|+257">Burundi (+257)</option>
+      <option value="Cameroun|+237">Cameroun (+237)</option>
+      <option value="Cap-Vert|+238">Cap-Vert (+238)</option>
+      <option value="Centrafrique|+236">Centrafrique (+236)</option>
+      <option value="Comores|+269">Comores (+269)</option>
+      <option value="Congo|+242">Congo (+242)</option>
+      <option value="Congo RDC|+243">Congo RDC (+243)</option>
+      <option value="Côte d'Ivoire|+225">Côte d'Ivoire (+225)</option>
+      <option value="Djibouti|+253">Djibouti (+253)</option>
+      <option value="Égypte|+20">Égypte (+20)</option>
+      <option value="Érythrée|+291">Érythrée (+291)</option>
+      <option value="Eswatini|+268">Eswatini (+268)</option>
+      <option value="Éthiopie|+251">Éthiopie (+251)</option>
+      <option value="Gabon|+241">Gabon (+241)</option>
+      <option value="Gambie|+220">Gambie (+220)</option>
+      <option value="Ghana|+233">Ghana (+233)</option>
+      <option value="Guinée|+224">Guinée (+224)</option>
+      <option value="Guinée-Bissau|+245">Guinée-Bissau (+245)</option>
+      <option value="Guinée Équatoriale|+240">Guinée Équatoriale (+240)</option>
+      <option value="Kenya|+254">Kenya (+254)</option>
+      <option value="Lesotho|+266">Lesotho (+266)</option>
+      <option value="Libéria|+231">Libéria (+231)</option>
+      <option value="Libye|+218">Libye (+218)</option>
+      <option value="Madagascar|+261">Madagascar (+261)</option>
+      <option value="Malawi|+265">Malawi (+265)</option>
+      <option value="Mali|+223">Mali (+223)</option>
+      <option value="Maroc|+212">Maroc (+212)</option>
+      <option value="Maurice|+230">Maurice (+230)</option>
+      <option value="Mauritanie|+222">Mauritanie (+222)</option>
+      <option value="Mozambique|+258">Mozambique (+258)</option>
+      <option value="Namibie|+264">Namibie (+264)</option>
+      <option value="Niger|+227">Niger (+227)</option>
+      <option value="Nigéria|+234">Nigéria (+234)</option>
+      <option value="Ouganda|+256">Ouganda (+256)</option>
+      <option value="Rwanda|+250">Rwanda (+250)</option>
+      <option value="Sao Tomé|+239">Sao Tomé (+239)</option>
+      <option value="Sénégal|+221">Sénégal (+221)</option>
+      <option value="Seychelles|+248">Seychelles (+248)</option>
+      <option value="Sierra Leone|+232">Sierra Leone (+232)</option>
+      <option value="Somalie|+252">Somalie (+252)</option>
+      <option value="Soudan|+249">Soudan (+249)</option>
+      <option value="Soudan du Sud|+211">Soudan du Sud (+211)</option>
+      <option value="Afrique du Sud|+27">Afrique du Sud (+27)</option>
+      <option value="Tanzanie|+255">Tanzanie (+255)</option>
+      <option value="Tchad|+235">Tchad (+235)</option>
+      <option value="Togo|+228">Togo (+228)</option>
+      <option value="Tunisie|+216">Tunisie (+216)</option>
+      <option value="Zambie|+260">Zambie (+260)</option>
+      <option value="Zimbabwe|+263">Zimbabwe (+263)</option>
+    </select>
+
+    <label>Numéro WhatsApp *</label>
+    <input type="tel" id="telephone" placeholder="Ex: 90 00 00 00" required>
+
+    <label>Ville (optionnel)</label>
+    <input type="text" id="ville" placeholder="Ex: Calavi, Abidjan, Dakar...">
+
+    <button type="submit">S'INSCRIRE SUR WHATSAPP →</button>
+  </form>
+  <div class="footer">© Kore Official - Tous droits réservés</div>
+</div>
+<script>
+document.getElementById('formInscription').addEventListener('submit', function(e){
+  e.preventDefault();
+  const numeroWhatsApp = "2290145994668";
+  const nom = document.getElementById('nom').value.trim();
+  const gmail = document.getElementById('gmail').value.trim();
+  const paysData = document.getElementById('pays').value.split('|');
+  const pays = paysData[0];
+  const indicatif = paysData[1];
+  const telephone = document.getElementById('telephone').value.trim();
+  const ville = document.getElementById('ville').value.trim() || "Non précisé";
+  const message = `Bonjour Kore Official ! Je veux m'inscrire.%0A%0A` +
+                  `✅ Nom: ${nom}%0A` +
+                  `📧 Gmail: ${gmail}%0A` +
+                  `🌍 Pays: ${pays} (${indicatif})%0A` +
+                  `📱 Téléphone: ${indicatif} ${telephone}%0A` +
+                  `📍 Ville: ${ville}`;
+  window.location.href = `https://wa.me/${numeroWhatsApp}?text=${message}`;
+});
+</script>
+</body>
+</html>
+```
